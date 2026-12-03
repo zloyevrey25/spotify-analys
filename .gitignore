@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.tobd-cache/
+data/raw/guardian*
+data/processed_v2/
