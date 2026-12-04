@@ -1,1 +1,2 @@
 -r requirements_2023_2025.txt
+-r requirements_dashboard.txt

@@ -1,0 +1,2 @@
+# Дополнение к requirements_2023_2025.txt. Совместимо с Python 3.9 и NumPy 1.26.4.
+plotly==6.5.2
