@@ -8,3 +8,25 @@ __pycache__/
 .tobd-cache/
 data/raw/guardian*
 data/processed_v2/
+
+# Локальные данные, окружение и конфиденциальные файлы
+.env
+.env.*
+!.env.example
+.venv/
+.tobd-cache/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+TOBD_2023_2025_complete/
+/*.docx
+/*.png
+/*.zip
+
+# Устаревшие ноутбуки
+/TOBD_2_2_music_sources_updated.ipynb
+/TOBD_2_3_data_preparation_updated.ipynb
+/TOBD_2_3_data_preparation.ipynb
+/TOBD_2_4_ml_analysis.ipynb
+/TOBD_2_5_performance_analysis.ipynb
