@@ -1,11 +1,1 @@
-ipykernel>=6.29,<7
-ipython>=8.18,<10
-numpy>=1.26,<3
-pandas>=2.2,<3
-python-dotenv>=1.0,<2
-requests>=2.32,<3
-scikit-learn>=1.5,<2
-scipy>=1.13,<2
-vaderSentiment==3.3.2
-matplotlib>=3.9,<4
-threadpoolctl>=3.5,<4
+-r requirements_2023_2025.txt

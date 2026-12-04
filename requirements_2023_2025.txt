@@ -1,0 +1,14 @@
+# Python 3.9+; на Mac с системным LibreSSL используем urllib3 1.x.
+ipykernel>=6.29,<7
+nbconvert>=7,<8
+nbformat>=5.9,<6
+numpy==1.26.4
+pandas>=2.2,<3
+requests>=2.32,<3
+urllib3>=1.26.18,<2
+python-dotenv>=1.0,<2
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+threadpoolctl>=3.2,<4
+vaderSentiment==3.3.2
